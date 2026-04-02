@@ -1,12 +1,16 @@
 {
-  "name": "utilities",
+  "name": "crm",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "CRM con Inteligencia Artificial - Sistema de gestión de relaciones con clientes potenciado por IA",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "docker-compose up --build",
+    "dev:down": "docker-compose down",
+    "dev:logs": "docker-compose logs -f",
+    "backend:dev": "cd packages/backend && npm run start:dev",
+    "frontend:dev": "cd packages/frontend && npm run dev",
+    "test": "cd packages/backend && npm test"
   },
-  "keywords": [],
+  "keywords": ["crm", "ai", "nestjs", "react", "typescript"],
   "author": "",
   "license": "ISC",
   "type": "commonjs"
