@@ -77,15 +77,20 @@ npm run dev          # Puerto 5173 (Vite default)
 
 ## Scripts Disponibles
 
+Comandos desde la raíz del monorepo (usando workspaces):
+
 | Comando | Descripción |
 |---------|-------------|
-| `npm run start:dev` | Backend con hot-reload |
-| `npm run test` | Tests unitarios (Jest) |
-| `npm run test:e2e` | Tests end-to-end |
-| `npm run lint` | ESLint con auto-fix |
-| `npm run format` | Formateo con Prettier |
-| `npm run dev` | Frontend Vite dev server |
-| `npm run build` | Build de producción |
+| `npm install` | Instala dependencias en raíz y todos los workspaces |
+| `npm run backend:dev` | Backend con hot-reload (puerto 3000) |
+| `npm run frontend:dev` | Frontend Vite dev server (puerto 5173) |
+| `npm run backend:test` | Tests unitarios del backend (Jest) |
+| `npm run frontend:test` | Tests del frontend |
+| `npm run build` | Build de producción en todos los workspaces |
+| `npm run lint` | ESLint en todos los workspaces |
+| `npm run test` | Tests en todos los workspaces |
+| `npm run dev` | Levantar todos los servicios con Docker |
+| `npm run dev:down` | Detener servicios de Docker |
 
 ## Estructura del Proyecto
 
